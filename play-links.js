@@ -2,8 +2,8 @@
 // Exemple : lunilo: "https://play.google.com/store/apps/details?id=xxx",
 // Les boutons « Google Play » apparaissent alors automatiquement sur le site.
 window.PLAY_LINKS = {
-  "deuxsecondes-parent": "",
-  "deuxsecondes-enfant": "",
+  "deuxsecondes-parent": "https://play.google.com/store/apps/details?id=com.deuxsecondes.parent",
+  "deuxsecondes-enfant": "https://play.google.com/store/apps/details?id=com.deuxsecondes.child",
   "lunilo": "https://play.google.com/store/apps/details?id=com.rafteldeveloppement.lunilo"
 };
 document.addEventListener("DOMContentLoaded", function () {
