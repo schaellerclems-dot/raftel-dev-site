@@ -133,6 +133,11 @@ figure.shot figcaption b{color:var(--text);display:block}
 .toc a{font-size:0.85rem;color:var(--text);text-decoration:none;border:1px solid rgba(255,255,255,0.15);border-radius:999px;padding:0.35rem 0.9rem}
 .toc a:hover{border-color:var(--blue);color:var(--blue)}
 @media(max-width:700px){.guide-split{grid-template-columns:1fr}.guide-split img{max-width:220px;margin:0 auto}.perm{grid-template-columns:96px 1fr;gap:1rem}.guide-step{padding:1.4rem 1.2rem}}
+.apps-notif{display:grid;grid-template-columns:1fr 1fr;gap:0.8rem;margin:1rem 0}
+.apps-notif div{background:var(--dark-3);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:0.9rem 1.1rem;font-size:0.9rem;color:var(--text-muted)}
+.apps-notif b{display:block;color:var(--text);font-size:0.98rem;margin-bottom:0.2rem}
+.guide-step h4.sub{font-size:1.02rem;margin:1.4rem 0 0.4rem;color:var(--text)}
+@media(max-width:700px){.apps-notif{grid-template-columns:1fr}}
 </style>
 <meta property="og:image" content="https://www.rafteldeveloppement.fr/og-deuxsecondes.png">
 <meta property="og:image:width" content="1200">
@@ -144,7 +149,7 @@ figure.shot figcaption b{color:var(--text);display:block}
 <meta name="twitter:description" content="Installer le contrôle parental DeuxSecondes en 10 minutes : appli Parent, appli enfant, code à 6 chiffres et les 5 autorisations Android expliquées une par une.">
 <meta name="twitter:image" content="https://www.rafteldeveloppement.fr/og-deuxsecondes.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.rafteldeveloppement.fr/"}, {"@type": "ListItem", "position": 2, "name": "DeuxSecondes", "item": "https://www.rafteldeveloppement.fr/deuxsecondes.html"}, {"@type": "ListItem", "position": 3, "name": "Guide d'installation", "item": "https://www.rafteldeveloppement.fr/deuxsecondes-installation.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "L'activation de l'accessibilité est grisée ou affiche « Paramètre restreint ».", "acceptedAnswer": {"@type": "Answer", "text": "Cela arrive surtout quand l'appli n'a pas été installée depuis Google Play. Ouvrez Paramètres > Applications > Deux Secondes, touchez les trois points en haut à droite, puis « Autoriser les paramètres restreints ». Revenez ensuite dans l'appli et relancez l'étape."}}, {"@type": "Question", "name": "Le code à 6 chiffres ne fonctionne pas.", "acceptedAnswer": {"@type": "Answer", "text": "Vérifiez que les deux téléphones sont bien connectés à internet, puis générez un nouveau code dans l'appli Parent et saisissez-le sans attendre."}}, {"@type": "Question", "name": "Le temps d'écran ou la position ne se mettent plus à jour.", "acceptedAnswer": {"@type": "Answer", "text": "C'est presque toujours l'économie de batterie. Passez la batterie de l'appli Deux Secondes en « Sans restriction » (voir l'étape 4) et ne forcez pas son arrêt."}}, {"@type": "Question", "name": "J'ai plusieurs enfants, comment faire ?", "acceptedAnswer": {"@type": "Answer", "text": "Un seul compte Parent suffit. Ajoutez un nouvel appareil dans l'appli Parent, puis refaites l'étape 2 et l'étape 3 sur le téléphone de chaque enfant."}}, {"@type": "Question", "name": "Comment désinstaller l'appli sur le téléphone de l'enfant ?", "acceptedAnswer": {"@type": "Answer", "text": "Désactivez d'abord la protection : Paramètres > Sécurité > Applis d'administration de l'appareil (le nom varie selon les marques), décochez Deux Secondes, puis désinstallez l'appli normalement."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "L'activation de l'accessibilité est grisée ou affiche « Paramètre restreint ».", "acceptedAnswer": {"@type": "Answer", "text": "Cela arrive surtout quand l'appli n'a pas été installée depuis Google Play. Ouvrez Paramètres > Applications > Deux Secondes, touchez les trois points en haut à droite, puis « Autoriser les paramètres restreints ». Revenez ensuite dans l'appli et relancez l'étape."}}, {"@type": "Question", "name": "Une messagerie ne déclenche aucune alerte.", "acceptedAnswer": {"@type": "Answer", "text": "Vérifiez les notifications de cette appli sur le téléphone de votre enfant : notifications autorisées, aperçu du message visible et discussion pas en sourdine (voir l'étape 4). Puis refaites le test avec un mot-clé."}}, {"@type": "Question", "name": "Le code à 6 chiffres ne fonctionne pas.", "acceptedAnswer": {"@type": "Answer", "text": "Vérifiez que les deux téléphones sont bien connectés à internet, puis générez un nouveau code dans l'appli Parent et saisissez-le sans attendre."}}, {"@type": "Question", "name": "Le temps d'écran ou la position ne se mettent plus à jour.", "acceptedAnswer": {"@type": "Answer", "text": "C'est presque toujours l'économie de batterie. Passez la batterie de l'appli Deux Secondes en « Sans restriction » (voir l'étape 5) et ne forcez pas son arrêt."}}, {"@type": "Question", "name": "J'ai plusieurs enfants, comment faire ?", "acceptedAnswer": {"@type": "Answer", "text": "Un seul compte Parent suffit. Ajoutez un nouvel appareil dans l'appli Parent, puis refaites l'étape 2 et l'étape 3 sur le téléphone de chaque enfant."}}, {"@type": "Question", "name": "Comment désinstaller l'appli sur le téléphone de l'enfant ?", "acceptedAnswer": {"@type": "Answer", "text": "Désactivez d'abord la protection : Paramètres > Sécurité > Applis d'administration de l'appareil (le nom varie selon les marques), décochez Deux Secondes, puis désinstallez l'appli normalement."}}]}</script>
 </head>
 <body>
 <nav>
@@ -161,7 +166,7 @@ figure.shot figcaption b{color:var(--text);display:block}
     <a class="play-btn" data-play="deuxsecondes-enfant" href="https://play.google.com/store/apps/details?id=com.deuxsecondes.child" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#FBBC04" d="M17.2 8.6 13.8 12l3.4 3.4 3.9-2.2c1.1-.6 1.1-1.8 0-2.4z"/><path fill="#4285F4" d="M3.6 1.8c.3-.2.8-.2 1.3.1l12.3 6.7-3.4 3.4z"/><path fill="#EA4335" d="M13.8 12l3.4 3.4-12.3 6.7c-.5.3-1 .3-1.3.1z"/></svg>Appli enfant</a>
   </div>
   <div class="toc">
-    <a href="#avant">Avant de commencer</a><a href="#etape-1">1. Appli Parent</a><a href="#etape-2">2. Appli enfant</a><a href="#etape-3">3. Les 5 autorisations</a><a href="#etape-4">4. Derniers réglages</a><a href="#aide">Un souci ?</a>
+    <a href="#avant">Avant de commencer</a><a href="#etape-1">1. Appli Parent</a><a href="#etape-2">2. Appli enfant</a><a href="#etape-3">3. Les 5 autorisations</a><a href="#etape-4">4. Notifications des messageries</a><a href="#etape-5">5. Derniers réglages</a><a href="#aide">Un souci ?</a>
   </div>
 </div>
 
@@ -207,13 +212,50 @@ figure.shot figcaption b{color:var(--text);display:block}
     <div class="perm"><img src="deuxsecondes-enfant-configuration.jpg" alt="Étape 1 sur 5 : service d'accessibilité" loading="lazy" width="398" height="884"><div><h4>1. Service d'accessibilité</h4><p>Touchez <b>Activer l'accessibilité</b>. Android ouvre ses réglages : allez dans <b>Applis téléchargées</b> (ou « Applications installées »), choisissez <b>Deux Secondes</b>, activez <b>Utiliser Deux Secondes</b>, puis confirmez avec <b>Autoriser</b>.</p><p class="why">C'est l'autorisation principale : elle permet de bloquer les applis, de mesurer le temps passé et de filtrer les contenus.</p></div></div>
     <div class="perm"><img src="deuxsecondes-etape-2-localisation.jpg" alt="Étape 2 sur 5 : permission de localisation" loading="lazy" width="398" height="884"><div><h4>2. Localisation</h4><p>Touchez <b>Autoriser la localisation</b>, choisissez <b>Lorsque vous utilisez l'appli</b>, puis, quand Android le propose, passez sur <b>Toujours autoriser</b>. Laissez <b>Position exacte</b> activée.</p><p class="why">Elle vous permet de voir la dernière position du téléphone. Sans « Toujours autoriser », la position ne se met à jour que lorsque l'appli est ouverte.</p></div></div>
     <div class="perm"><img src="deuxsecondes-etape-3-administrateur.jpg" alt="Étape 3 sur 5 : administrateur de l'appareil" loading="lazy" width="398" height="884"><div><h4>3. Administrateur de l'appareil</h4><p>Touchez <b>Activer la protection</b>, puis <b>Activer cette appli d'administration</b>.</p><p class="why">Elle empêche de désinstaller Deux Secondes en deux gestes, sans votre accord.</p></div></div>
-    <div class="perm"><img src="deuxsecondes-etape-4-notifications.jpg" alt="Étape 4 sur 5 : analyse des notifications" loading="lazy" width="398" height="884"><div><h4>4. Analyse des notifications</h4><p>Touchez <b>Activer l'accès aux notifications</b>, choisissez <b>Deux Secondes</b> dans la liste, activez <b>Autoriser l'accès aux notifications</b> et confirmez.</p><p class="why">C'est ce qui permet de repérer insultes, menaces et moqueries dans les messages reçus (WhatsApp, Instagram, SMS…), même s'ils sont chiffrés.</p></div></div>
+    <div class="perm"><img src="deuxsecondes-etape-4-notifications.jpg" alt="Étape 4 sur 5 : analyse des notifications" loading="lazy" width="398" height="884"><div><h4>4. Analyse des notifications</h4><p>Touchez <b>Activer l'accès aux notifications</b>, choisissez <b>Deux Secondes</b> dans la liste, activez <b>Autoriser l'accès aux notifications</b> et confirmez.</p><p class="why">C'est ce qui permet de repérer insultes, menaces et moqueries dans les messages reçus (WhatsApp, Instagram, SMS…), même s'ils sont chiffrés. Pensez ensuite à régler les notifications de chaque messagerie (<a href="#etape-4" style="color:var(--blue)">étape 4</a>).</p></div></div>
     <div class="perm"><img src="deuxsecondes-etape-5-utilisation.jpg" alt="Étape 5 sur 5 : données d'utilisation" loading="lazy" width="398" height="884"><div><h4>5. Données d'utilisation</h4><p>Touchez <b>Autoriser l'accès aux données</b>, choisissez <b>Deux Secondes</b>, puis activez <b>Autoriser l'accès aux données d'utilisation</b>.</p><p class="why">Elle sert à mesurer précisément le temps passé sur chaque application, même si la protection a été arrêtée un moment.</p></div></div>
     <div class="tip"><b>C'est terminé quand</b> l'écran « Tout est configuré ! Cet appareil est maintenant protégé » s'affiche. Une notification permanente indique alors à votre enfant que son téléphone est protégé.</div>
   </div>
 
   <div class="guide-step" id="etape-4">
-    <h3><span class="num">4</span>Derniers réglages conseillés</h3>
+    <h3><span class="num">4</span>Réglez les notifications des messageries</h3>
+    <p class="where">Sur le téléphone de votre enfant · indispensable pour la détection du cyberharcèlement</p>
+    <p style="color:var(--text-muted)">DeuxSecondes repère les insultes, menaces et moqueries <b style="color:var(--text)">dans les notifications que reçoit votre enfant</b>. Si une appli n'envoie pas de notification, ou affiche seulement « Nouveau message » sans le texte, il n'y a rien à analyser. Il faut donc que chaque messagerie et chaque réseau social affiche ses notifications <b style="color:var(--text)">avec le contenu complet du message</b>.</p>
+
+    <h4 class="sub">A. Le réglage général du téléphone (une seule fois)</h4>
+    <ol>
+      <li>Ouvrez <b>Paramètres > Notifications</b>.</li>
+      <li>Dans <b>Notifications sur l'écran de verrouillage</b> (ou « Écran de verrouillage »), choisissez <b>Afficher tout le contenu</b>. Certains téléphones (Xiaomi, Huawei, Oppo…) masquent le texte des messages par défaut.</li>
+      <li>Si une option <b>Notifications sensibles</b> ou <b>Masquer le contenu</b> existe, désactivez-la.</li>
+    </ol>
+
+    <h4 class="sub">B. Pour chaque appli de messagerie ou réseau social</h4>
+    <ol>
+      <li>Ouvrez <b>Paramètres > Applications</b>, puis l'appli (WhatsApp, Instagram, Snapchat…).</li>
+      <li>Touchez <b>Notifications</b> et activez <b>Autoriser les notifications</b>.</li>
+      <li>Vérifiez que <b>toutes les catégories liées aux messages</b> sont activées : messages, messages de groupe, demandes de message, commentaires, mentions.</li>
+    </ol>
+
+    <h4 class="sub">C. Dans les réglages de chaque appli</h4>
+    <p style="color:var(--text-muted)">Certaines applis ont leur propre interrupteur pour cacher le texte des messages. Voici où regarder :</p>
+    <div class="apps-notif">
+      <div><b>WhatsApp</b>Paramètres > Notifications : laissez activées les notifications des messages et des groupes. Ne mettez aucune discussion en sourdine.</div>
+      <div><b>Instagram</b>Profil > menu ☰ > Notifications > Messages : activez « Messages » et « Demandes de message ». Dans « Publications, stories et commentaires », activez les commentaires.</div>
+      <div><b>Snapchat</b>Profil > ⚙️ Paramètres > Notifications : activez les notifications des Chats et des Snaps.</div>
+      <div><b>TikTok</b>Profil > menu ☰ > Paramètres et confidentialité > Notifications : activez « Messages directs », « Commentaires » et « Mentions ».</div>
+      <div><b>Telegram</b>Paramètres > Notifications et sons : activez « Aperçu du message » pour les discussions privées et pour les groupes.</div>
+      <div><b>Discord</b>Paramètres > Notifications : activez les notifications. Sur chaque serveur : appui long > Paramètres de notification > « Tous les messages ».</div>
+      <div><b>Messenger</b>Profil > Notifications et sons : activez les notifications et l'aperçu des messages.</div>
+      <div><b>SMS et Signal</b>Dans l'appli Messages : notifications et aperçu activés. Dans Signal : Paramètres > Notifications > Afficher > « Nom et message ».</div>
+    </div>
+    <p style="color:var(--text-muted);font-size:0.88rem">Les noms des menus changent un peu selon les versions. Retenez la règle : <b style="color:var(--text)">notifications activées, aperçu du message visible, aucune discussion en sourdine</b>.</p>
+
+    <div class="tip"><b>Faites le test :</b> depuis votre téléphone, envoyez à votre enfant un message contenant un des mots-clés que vous avez définis dans l'appli Parent. Une alerte doit arriver sur votre téléphone en quelques secondes. Sinon, revérifiez les réglages de l'appli utilisée.</div>
+    <p style="color:var(--text-muted);font-size:0.88rem;margin-top:1rem">Bon à savoir : quand votre enfant a l'appli ouverte, DeuxSecondes lit aussi les messages affichés à l'écran (WhatsApp, Instagram, Snapchat, TikTok, Telegram, Discord). Les photos, vidéos et messages vocaux, eux, ne sont pas analysés : seul le texte l'est.</p>
+  </div>
+
+  <div class="guide-step" id="etape-5">
+    <h3><span class="num">5</span>Derniers réglages conseillés</h3>
     <p class="where">Sur les deux téléphones</p>
     <ol>
       <li><b>Batterie</b> (téléphone de l'enfant) : si Android propose d'ignorer l'optimisation de la batterie, acceptez. Sur Samsung, Xiaomi, Oppo ou Huawei, vérifiez aussi : Paramètres > Applications > Deux Secondes > Batterie > <b>Sans restriction</b>. Sinon le téléphone peut mettre l'appli en veille.</li>
@@ -226,8 +268,9 @@ figure.shot figcaption b{color:var(--text);display:block}
   <h2>Les questions qu'on nous pose</h2>
   <div class="faq">
     <div class="faq-item"><p class="faq-q">L'activation de l'accessibilité est grisée ou affiche « Paramètre restreint ».</p><p class="faq-a">Cela arrive surtout quand l'appli n'a pas été installée depuis Google Play. Ouvrez Paramètres > Applications > Deux Secondes, touchez les trois points en haut à droite, puis « Autoriser les paramètres restreints ». Revenez ensuite dans l'appli et relancez l'étape.</p></div>
+    <div class="faq-item"><p class="faq-q">Une messagerie ne déclenche aucune alerte.</p><p class="faq-a">Vérifiez les notifications de cette appli sur le téléphone de votre enfant : notifications autorisées, aperçu du message visible et discussion pas en sourdine (voir l'étape 4). Puis refaites le test avec un mot-clé.</p></div>
     <div class="faq-item"><p class="faq-q">Le code à 6 chiffres ne fonctionne pas.</p><p class="faq-a">Vérifiez que les deux téléphones sont bien connectés à internet, puis générez un nouveau code dans l'appli Parent et saisissez-le sans attendre.</p></div>
-    <div class="faq-item"><p class="faq-q">Le temps d'écran ou la position ne se mettent plus à jour.</p><p class="faq-a">C'est presque toujours l'économie de batterie. Passez la batterie de l'appli Deux Secondes en « Sans restriction » (voir l'étape 4) et ne forcez pas son arrêt.</p></div>
+    <div class="faq-item"><p class="faq-q">Le temps d'écran ou la position ne se mettent plus à jour.</p><p class="faq-a">C'est presque toujours l'économie de batterie. Passez la batterie de l'appli Deux Secondes en « Sans restriction » (voir l'étape 5) et ne forcez pas son arrêt.</p></div>
     <div class="faq-item"><p class="faq-q">J'ai plusieurs enfants, comment faire ?</p><p class="faq-a">Un seul compte Parent suffit. Ajoutez un nouvel appareil dans l'appli Parent, puis refaites l'étape 2 et l'étape 3 sur le téléphone de chaque enfant.</p></div>
     <div class="faq-item"><p class="faq-q">Comment désinstaller l'appli sur le téléphone de l'enfant ?</p><p class="faq-a">Désactivez d'abord la protection : Paramètres > Sécurité > Applis d'administration de l'appareil (le nom varie selon les marques), décochez Deux Secondes, puis désinstallez l'appli normalement.</p></div>
   </div>
