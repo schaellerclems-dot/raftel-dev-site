@@ -4,7 +4,8 @@
 window.PLAY_LINKS = {
   "deuxsecondes-parent": "https://play.google.com/store/apps/details?id=com.deuxsecondes.parent",
   "deuxsecondes-enfant": "https://play.google.com/store/apps/details?id=com.deuxsecondes.child",
-  "lunilo": "https://play.google.com/store/apps/details?id=com.rafteldeveloppement.lunilo"
+  "lunilo": "https://play.google.com/store/apps/details?id=com.rafteldeveloppement.lunilo",
+  "doucereprise": "https://play.google.com/store/apps/details?id=com.rafteldeveloppement.doucereprise"
 };
 // Suivi des sources : ajoute un paramètre « referrer » aux liens Google Play,
 // pour voir dans la Play Console d'où viennent les installations
