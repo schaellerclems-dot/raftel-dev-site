@@ -1,6 +1,16 @@
 {
   "redirects": [
     {
+      "source": "/go/l",
+      "destination": "https://play.google.com/store/apps/details?id=com.rafteldeveloppement.lunilo&referrer=utm_source%3Dsite%26utm_medium%3Dqr%26utm_campaign%3Dsite_lunilo",
+      "permanent": false
+    },
+    {
+      "source": "/go/d",
+      "destination": "https://play.google.com/store/apps/details?id=com.deuxsecondes.parent&referrer=utm_source%3Dsite%26utm_medium%3Dqr%26utm_campaign%3Dsite_deuxsecondes",
+      "permanent": false
+    },
+    {
       "source": "/sentikel.html",
       "destination": "/",
       "permanent": true

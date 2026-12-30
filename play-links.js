@@ -62,6 +62,9 @@ document.addEventListener("DOMContentLoaded", function () {
 var RAFTEL_ADS_ID = "AW-18598929403";
 var RAFTEL_ADS_CONVERSION = "AW-18598929403/vVcmCNjvhdIdEPvH1KRF";
 var RAFTEL_CONSENT_DAYS = 182;
+// Mettre true quand une campagne Google Ads est active : le bandeau cookies revient alors.
+// À false, aucun bandeau et aucun appel à Google.
+var RAFTEL_ADS_ACTIVE = false;
 
 function raftelConsent() {
   try {
@@ -72,7 +75,7 @@ function raftelConsent() {
 }
 
 function raftelLoadAds() {
-  if (window.__raftelAds) return;
+  if (!RAFTEL_ADS_ACTIVE || window.__raftelAds) return;
   window.__raftelAds = true;
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { window.dataLayer.push(arguments); };
@@ -122,13 +125,18 @@ function raftelShowBanner() {
 // Pour un lien « Gérer mes cookies » : <a href="#" onclick="raftelCookieChoice();return false">
 function raftelCookieChoice() {
   try { localStorage.removeItem("raftel_consent"); } catch (e) {}
+  if (!RAFTEL_ADS_ACTIVE) {
+    var l = document.querySelector('a[onclick*="raftelCookieChoice"]');
+    if (l) l.textContent = "votre choix est effacé, aucun cookie publicitaire n'est utilisé en ce moment";
+    return;
+  }
   raftelShowBanner();
 }
 
 document.addEventListener("DOMContentLoaded", function () {
   var c = raftelConsent();
   if (c === true) raftelLoadAds();
-  else if (c === null) raftelShowBanner();
+  else if (c === null && RAFTEL_ADS_ACTIVE) raftelShowBanner();
 });
 
 // Un clic sur un bouton Google Play = une conversion (si le visiteur a accepté).
@@ -138,3 +146,35 @@ document.addEventListener("click", function (e) {
     window.gtag("event", "conversion", { send_to: RAFTEL_ADS_CONVERSION, transport_type: "beacon" });
   }
 }, true);
+
+// ---------------------------------------------------------------------------
+// Message adapté à l'appareil : les applis n'existent que sur Android.
+// iPhone/iPad : on le dit et on propose d'envoyer le lien. Ordinateur : QR code.
+// Android : bouton d'installation collé en bas une fois le bouton principal dépassé.
+// ---------------------------------------------------------------------------
+function raftelOS() {
+  var u = navigator.userAgent;
+  if (/Android|CrOS/i.test(u)) return "android";
+  if (/iPhone|iPad|iPod/i.test(u) || (/Macintosh/i.test(u) && navigator.maxTouchPoints > 1)) return "ios";
+  return "desktop";
+}
+document.addEventListener("DOMContentLoaded", function () {
+  var os = raftelOS();
+  document.querySelectorAll("[data-os]").forEach(function (e) { e.hidden = e.getAttribute("data-os") !== os; });
+  document.querySelectorAll("[data-share]").forEach(function (a) {
+    var url = a.getAttribute("data-share"), title = a.getAttribute("data-share-title");
+    a.href = "mailto:?subject=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(url);
+    a.addEventListener("click", function (e) {
+      if (!navigator.share) return;
+      e.preventDefault();
+      navigator.share({ title: title, url: url }).catch(function () {});
+    });
+  });
+  var bar = document.querySelector("[data-sticky]"), cta = document.querySelector("[data-cta]");
+  if (os === "android" && bar && cta && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (en) {
+      var r = en[en.length - 1];
+      bar.hidden = r.isIntersecting || r.boundingClientRect.top > 0;
+    }).observe(cta);
+  }
+});
